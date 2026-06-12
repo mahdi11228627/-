@@ -13,11 +13,6 @@ import 'package:spotube/provider/metadata_plugin/metadata_plugin_provider.dart';
 import 'package:spotube/provider/metadata_plugin/updater/update_checker.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-final validAbilities = {
-  PluginAbilities.metadata: ("Metadata", SpotubeIcons.album),
-  PluginAbilities.audioSource: ("Audio Source", SpotubeIcons.music),
-};
-
 class MetadataInstalledPluginItem extends HookConsumerWidget {
   final PluginConfiguration plugin;
   final bool isDefaultMetadata;
@@ -116,10 +111,15 @@ class MetadataInstalledPluginItem extends HookConsumerWidget {
                       runSpacing: 8,
                       children: [
                         for (final ability in plugin.abilities)
-                          if (validAbilities.keys.contains(ability))
+                          if (ability == PluginAbilities.metadata)
                             SecondaryBadge(
-                              leading: Icon(validAbilities[ability]!.$2),
-                              child: Text(validAbilities[ability]!.$1),
+                              leading: const Icon(SpotubeIcons.album),
+                              child: Text(context.l10n.metadata),
+                            )
+                          else if (ability == PluginAbilities.audioSource)
+                            SecondaryBadge(
+                              leading: const Icon(SpotubeIcons.music),
+                              child: Text(context.l10n.audio_source),
                             ),
                       ],
                     ),

@@ -17,7 +17,14 @@ import 'package:spotube/provider/metadata_plugin/tracks/album.dart';
 import 'package:spotube/services/audio_player/audio_player.dart';
 
 extension FormattedAlbumType on SpotubeAlbumType {
-  String get formatted => name.replaceFirst(name[0], name[0].toUpperCase());
+  String localizedName(BuildContext context) {
+    return switch (this) {
+      SpotubeAlbumType.album => context.l10n.spotube_album_type_album,
+      SpotubeAlbumType.single => context.l10n.spotube_album_type_single,
+      SpotubeAlbumType.compilation =>
+        context.l10n.spotube_album_type_compilation,
+    };
+  }
 }
 
 class AlbumCard extends HookConsumerWidget {
@@ -65,7 +72,8 @@ class AlbumCard extends HookConsumerWidget {
 
     final isLoading =
         (isPlaylistPlaying && isFetchingActiveTrack) || updating.value;
-    final description = "${album.albumType.name} • ${album.artists.asString()}";
+    final description =
+        "${album.albumType.localizedName(context)} • ${album.artists.asString()}";
 
     final onTap = useCallback(() {
       context.navigateTo(AlbumRoute(id: album.id, album: album));

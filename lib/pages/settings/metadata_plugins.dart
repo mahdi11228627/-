@@ -231,10 +231,10 @@ class SettingsMetadataProviderPage extends HookConsumerWidget {
                   onChanged: (value) {
                     tabState.value = value;
                   },
-                  children: const [
-                    TabItem(child: Text("All")),
-                    TabItem(child: Text("Metadata")),
-                    TabItem(child: Text("Audio Source")),
+                  children: [
+                    TabItem(child: Text(context.l10n.all)),
+                    TabItem(child: Text(context.l10n.metadata)),
+                    TabItem(child: Text(context.l10n.audio_source)),
                   ],
                 ),
               ),
@@ -296,8 +296,8 @@ class SettingsMetadataProviderPage extends HookConsumerWidget {
                     enabled: true,
                     child: MetadataPluginRepositoryItem(
                       pluginRepo: MetadataPluginRepository(
-                        name: "Loading...",
-                        description: "Loading...",
+                        name: context.l10n.loading,
+                        description: context.l10n.loading,
                         repoUrl: "",
                         owner: "",
                         topics: [],
