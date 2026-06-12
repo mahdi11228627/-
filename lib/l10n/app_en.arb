@@ -469,5 +469,16 @@
   "scrobbling": "Scrobbling",
   "source": "Source: ",
   "uncompressed": "Uncompressed",
-  "dab_music_source_description": "For audiophiles. Provides high-quality/lossless audio streams. Accurate ISRC based track matching."
+  "dab_music_source_description": "For audiophiles. Provides high-quality/lossless audio streams. Accurate ISRC based track matching.",
+  "plugin_update_available": "Plugin update available",
+  "dismiss": "Dismiss",
+  "plugin_name_version_available": "{name} ({version}) available.",
+  "changelog": "Changelog",
+  "website": "Website",
+  "all": "All",
+  "metadata": "Metadata",
+  "spotube_metadata_plugin": "Spotube Metadata Plugin",
+  "spotube_album_type_album": "Album",
+  "spotube_album_type_single": "Single",
+  "spotube_album_type_compilation": "Compilation"
 }

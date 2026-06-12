@@ -1,6 +1,8 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
+import 'package:spotube/extensions/context.dart';
 import 'package:spotube/collections/routes.gr.dart';
+import 'package:spotube/modules/album/album_card.dart';
 import 'package:spotube/components/links/artist_link.dart';
 import 'package:spotube/components/ui/button_tile.dart';
 import 'package:spotube/models/metadata/metadata.dart';
@@ -30,7 +32,7 @@ class StatsAlbumItem extends StatelessWidget {
       subtitle: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text("${album.albumType.formatted} • "),
+          Text("${album.albumType.localizedName(context)} • "),
           Flexible(
             child: ArtistLink(
               artists: album.artists,

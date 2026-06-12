@@ -100,7 +100,7 @@ class AboutSpotubePage extends HookConsumerWidget {
                           ),
                           const TableRow(
                             cells: [
-                              TableCell(child: Text("Website")),
+                              TableCell(child: Text(context.l10n.website)),
                               colon,
                               TableCell(
                                 child: Hyperlink(

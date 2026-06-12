@@ -1,1 +1,393 @@
-{}
+{
+  "ar": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "bn": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ca": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "cs": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "de": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "es": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "eu": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "fi": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "fr": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "hi": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "id": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "it": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ja": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ka": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ko": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ne": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "nl": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "pl": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "pt": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ru": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "ta": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "th": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "tl": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "tr": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "uk": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "vi": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "zh": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ],
+
+  "zh_TW": [
+    "plugin_update_available",
+    "dismiss",
+    "plugin_name_version_available",
+    "changelog",
+    "website",
+    "all",
+    "metadata",
+    "spotube_metadata_plugin",
+    "spotube_album_type_album",
+    "spotube_album_type_single",
+    "spotube_album_type_compilation"
+  ]
+}
