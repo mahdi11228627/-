@@ -659,8 +659,8 @@ class $PreferencesTableTable extends PreferencesTable
       GeneratedColumn<String>('locale', aliasedName, false,
               type: DriftSqlType.string,
               requiredDuringInsert: false,
-              defaultValue: const Constant(
-                  '{"languageCode":"system","countryCode":"system"}'))
+              defaultValue:
+                  const Constant('{"languageCode":"fa","countryCode":"IR"}'))
           .withConverter<Locale>($PreferencesTableTable.$converterlocale);
   @override
   late final GeneratedColumnWithTypeConverter<Market, String> market =

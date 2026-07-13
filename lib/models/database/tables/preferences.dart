@@ -66,7 +66,7 @@ class PreferencesTable extends Table {
       textEnum<LayoutMode>().withDefault(Constant(LayoutMode.adaptive.name))();
   TextColumn get locale => text()
       .withDefault(
-        const Constant('{"languageCode":"system","countryCode":"system"}'),
+        const Constant('{"languageCode":"fa","countryCode":"IR"}'),
       )
       .map(const LocaleConverter())();
   TextColumn get market =>
@@ -104,7 +104,7 @@ class PreferencesTable extends Table {
       closeBehavior: CloseBehavior.close,
       accentColorScheme: SpotubeColor(Colors.slate.value, name: "Slate"),
       layoutMode: LayoutMode.adaptive,
-      locale: const Locale("system", "system"),
+      locale: const Locale("fa", "IR"),
       market: Market.US,
       searchMode: SearchMode.youtube,
       downloadLocation: "",
